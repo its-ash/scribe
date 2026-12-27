@@ -175,7 +175,7 @@ class _HomeScreenState extends State<HomeScreen> {
   };
 
   String _pillTitle() {
-    if (!s.settings.speakerSeparation) return 'Bolo';
+    if (!s.settings.speakerSeparation) return 'Scribe';
     return switch (s.settings.speakerCount) {
       2 => 'Bolo · 2P',
       3 => 'Bolo · 3P',
