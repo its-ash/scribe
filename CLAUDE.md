@@ -1,4 +1,4 @@
-# Scribe (package: bolo / com.itsash.bolo)
+# Voice Notes (package: bolo / com.itsash.bolo)
 
 Voice notes turned into searchable text, on the device. Tap record, talk, get live text. Notes
 list with full-text search, audio playback, edit, pin, share, delete. Hindi, English (India) or the
@@ -81,9 +81,9 @@ partial words match, more hits rank first.
 
 ## Release (Ash Store)
 
-- `store.json` (id `bolo`, repo its-ash/scribe), `store.mk`, `index.html` + `CNAME` (`scribe.itsash.in`).
+- `store.json` (id `bolo`, repo its-ash/voice-notes), `store.mk`, `index.html` + `CNAME` (`voice-notes.itsash.in`).
   See `../ash-store/store-kit/STORE.md`.
-- `make deploy` = bump version, build, commit, tag, push, GitHub release with `scribe.apk`. Never
+- `make deploy` = bump version, build, commit, tag, push, GitHub release with `voice-notes.apk`. Never
   create releases, tags or asset names by hand.
 - Do not edit `store.mk` here. Edit `../ash-store/store-kit/store.mk`, then run `make store-sync`
   at the workspace root.

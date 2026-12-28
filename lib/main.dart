@@ -36,7 +36,7 @@ class BoloApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return UiApp(
-      title: 'Scribe',
+      title: 'Voice Notes',
       home: HomeScreen(services: services),
     );
   }

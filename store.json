@@ -1,11 +1,11 @@
 {
-  "id": "scribe",
-  "name": "Scribe",
-  "repo": "its-ash/scribe",
+  "id": "voice-notes",
+  "name": "Voice Notes",
+  "repo": "its-ash/voice-notes",
   "package": "com.itsash.bolo",
   "tagline": "Speak and it becomes searchable text. Voice notes in English and Hindi, on your phone.",
-  "description": "Scribe turns your voice into notes you can search. Tap the big button and talk: your words appear as text while you speak, using the speech recognizer on your phone, offline when a speech pack is installed. It keeps listening through pauses, so you can dictate a long note. Pick English (India), Hindi or your device language. Where the phone allows it, Scribe also keeps the audio so you can play it back. Search across every transcript, edit mistakes, pin important notes, and share the text or the audio. No account, nothing uploaded.",
+  "description": "Voice Notes turns your voice into notes you can search. Tap the big button and talk: your words appear as text while you speak, using the speech recognizer on your phone, offline when a speech pack is installed. It keeps listening through pauses, so you can dictate a long note. Pick English (India), Hindi or your device language. Where the phone allows it, Voice Notes also keeps the audio so you can play it back. Search across every transcript, edit mistakes, pin important notes, and share the text or the audio. No account, nothing uploaded.",
   "category": "Productivity",
   "icon": "assets/icon/logo-1024.png",
-  "homepage": "https://scribe.itsash.in/"
+  "homepage": "https://voice-notes.itsash.in/"
 }

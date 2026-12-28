@@ -79,7 +79,7 @@ class SettingsScreen extends StatelessWidget {
               ),
             ),
             const UiAppearanceSection(),
-            const UiUpdateSection(storeId: 'scribe'),
+            const UiUpdateSection(storeId: 'voice-notes'),
           ],
         ),
       ),

@@ -1,4 +1,4 @@
-STORE_ID := scribe
+STORE_ID := voice-notes
 
 .PHONY: run build clean test
 
@@ -16,10 +16,10 @@ clean:
 	rm -rf dist
 
 # deploy, release, bump, store-check, store-meta, version
-EXTRA_ASSETS := dist/bolo.apk
+EXTRA_ASSETS := dist/bolo.apk dist/scribe.apk
 RELEASE_DEPS := legacy-asset
 
 legacy-asset:
-	@mkdir -p dist && cp "$(APK)" dist/bolo.apk
+	@mkdir -p dist && cp "$(APK)" dist/bolo.apk && cp "$(APK)" dist/scribe.apk
 
 include store.mk
